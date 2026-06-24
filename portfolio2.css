@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+
+nav{
+    background:rgb(131, 60, 60);
+    color:white;
+    padding:15px 30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:sticky;
+    top:0;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.nav-links a:hover{
+    color:#ffcc80;
+}
+
+
+
+.hero{
+    height:100vh;
+    background-image:url("https://i.pinimg.com/736x/55/23/65/552365b3e606ea187a8568836b74ed02.jpg");
+    background-size:cover;
+    background-position:center;
+
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    color:white;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.5);
+    padding:30px;
+    border-radius:10px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    background:#8d6e63;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#6d4c41;
+}
+
+
+
+.about,
+.menu,
+.reviews,
+.contact{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    margin-top:15px;
+}
+
+
+
+.menu-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    width:250px;
+    padding:20px;
+    border:1px solid lightgray;
+    border-radius:10px;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+
+.review-box{
+    max-width:500px;
+    margin:20px auto;
+    padding:20px;
+    background:#f5f5f5;
+    border-radius:10px;
+}
+
+
+
+.contact{
+    background:white;
+}
+
+
+
+footer{
+    background:#3e2723;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    .nav-links{
+        margin-top:10px;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+}
